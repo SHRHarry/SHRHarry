@@ -7,11 +7,11 @@
 :office: Currently working as a software engineer, supporting Microsoft Translation services.  
 :mortar_board: M.S. in Electrical Engineering from [National Central University (NCU)](https://www.ncu.edu.tw/tw/index.html), Taiwan.  
 
-## :bar_chart: Dev Pulse
-![Private Activity](https://raw.githubusercontent.com/SHRHarry/SHRHarry/main/.github/metrics/private-activity.svg?v=20260308b)
-
 ## :snake: Contributions
 ![Contribution Snake](https://raw.githubusercontent.com/SHRHarry/SHRHarry/output/github-contribution-grid-snake-dark.svg)
+
+## :bar_chart: Dev Pulse
+![Private Activity](https://raw.githubusercontent.com/SHRHarry/SHRHarry/main/.github/metrics/private-activity.svg?v=20260308b)
 
 ## :computer: Skills
 ### Frontend
